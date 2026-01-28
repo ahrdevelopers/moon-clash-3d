@@ -1,0 +1,19 @@
+{
+    "paks": [
+        "assets1_r209B.png",
+        "moon_r8C09.png"
+    ],
+    "pak_sizes": {
+        "assets1_r209B.png": 9610220,
+        "moon_r8C09.png": 8640984
+    },
+    "preload_paks": [
+        "assets1_r209B.png"
+    ],
+    "map_paks": {
+        "moon": "moon_r8C09.png"
+    },
+    "map_hashes": {
+        "moon": "88A86C00"
+    }
+}
